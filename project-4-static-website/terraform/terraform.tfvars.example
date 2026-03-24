@@ -1,0 +1,24 @@
+aws_region   = "us-east-1"
+project_name = "static-website"
+environment  = "prod"
+
+# Domain name (must be registered in Route53)
+domain_name = "example.com"
+
+# S3 bucket name (must be globally unique)
+s3_bucket_name = "my-static-website-bucket-12345"
+
+# CloudFront
+cloudfront_enabled    = true
+cloudfront_price_class = "PriceClass_100"
+
+# Caching
+cache_default_ttl = 3600
+cache_max_ttl     = 86400
+
+# HTTPS
+enable_https = true
+
+# Logging
+enable_logging      = true
+log_retention_days  = 30
